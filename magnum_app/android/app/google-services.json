@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "44549897121",
+    "project_id": "magnum-876cf",
+    "storage_bucket": "magnum-876cf.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:44549897121:android:40e87e97c51bbb536d69e0",
+        "android_client_info": {
+          "package_name": "br.com.magnumbank.magnum_app"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBJgQfZbQXUK7zMvxK4AMl-lQws_b2t6kc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
